@@ -18,11 +18,84 @@ This library will help you integrate your application with Dragonpay payment gat
 ***
 
 **Example**
-<?php  
+``` <?php  
 use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Dragonpay;
-class TestController{  
+class TestController
+{  
   
-  public function postCheckout(){  
-     
+  public function postCheckout()
+  {
+     $parameters = array(
+         'merchantid'  => 'MERCHANTID',
+         'txnid'       => rand(),
+         'amount'      => 10,
+         'ccy'         => 'PHP',
+         'description' => 'Test',
+         'email'       => 'testemail@example.com',
+         'key'         => 'YOURKEY',
+     );  
+     $dragonpay = (new Dragonpay($parameters))->away();
   }
 }
+``` 
+
+***
+
+**Or if you are using Laravel, you can inject the Dragonpay class directly anywhere in class constructor like in Controller.**
+
+``` 
+use App\Http\Controllers\Controller;
+use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Dragonpay;
+
+class CheckoutController extends Controller
+{
+
+   
+   protected $dragonpay;
+
+   public function __construct(Dragonpay $dragonpay)
+   {
+       $this->dragonpay = $dragonpay;
+   }
+
+   public function checkout()
+   {
+        $parameters = array(
+         'merchantid'  => 'MERCHANTID',
+         'txnid'       => rand(),
+         'amount'      => 10,
+         'ccy'         => 'PHP',
+         'description' => 'Test',
+         'email'       => 'testemail@example.com',
+         'key'         => 'YOURKEY',
+     );
+
+     // call the setRequestParameters() to set the Request parameters required by dragonpay
+     $this->dragonpay->setRequestParameters($parameters)->away();
+   }
+}
+```
+
+***
+**Enabling sandbox mode? Useful during testing**
+* By default, this library use sandbox. If you wish to use the **production **of your Dragonpay merchant account.  
+you can add the 3rd parameter and set it to **false** when you initialize the **Dragonpay** class, same also when  
+calling the **setRequestParameters().**   
+  
+**Example:**
+```
+$dragonpay = (new Dragonpay($parameters, null, false))->away();
+OR  
+$dragonpay = new Dragonpay;  
+$dragonpay->setRequestParameters($parameters, null, false)->away();
+```  
+
+***
+**Specifying Dragonpay payment gateway url**  
+* If you wish to specify or change the dragonpay url, you can pass the actual url in the second parameter of Dragonpay class's __constructor or setRequestParameters(). **But this is not necessary as this library automatically set the production and sandbox url by default**.
+```
+$dragonpay = (new Dragonpay($parameters, 'http://test.dragonpay.com/Pay.aspx', false))->away();
+OR  
+$dragonpay = new Dragonpay;  
+$dragonpay->setRequestParameters($parameters, 'http://test.dragonpay.com/Pay.aspx', false)->away();
+``` 
