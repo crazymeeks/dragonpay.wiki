@@ -1,5 +1,6 @@
-Welcome to the dragonpay wiki!
-
+![Dragonpay](https://www.dragonpay.ph/wp-content/themes/wp365_theme/img/logo_dragonpay.png)  
+## Welcome to the dragonpay wiki!  
+  
 This library will help you integrate your application with Dragonpay payment gateway.
 
 **Requirements:**
