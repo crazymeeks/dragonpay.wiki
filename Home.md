@@ -100,3 +100,22 @@ OR
 $dragonpay = new Dragonpay;  
 $dragonpay->setRequestParameters($parameters, 'http://test.dragonpay.com/Pay.aspx', false)->away();
 ``` 
+
+***
+**Payment Channel Filtering**  
+Payment Channels are grouped together by type. E.g Online Banking, Over-the-Counter/ATM, etc.  
+You can set payment channel by calling `filterPaymentChannel()` method.
+
+**Example**  
+```  
+$dragonpay = new Dragonpay;  
+// Over-the-Counter Banking and ATM
+$dragonpay->filterPaymentChannel(2);  
+$dragonpay->setRequestParameters($parameters, 'http://test.dragonpay.com/Pay.aspx', false)->away();
+```  
+This will redirect to link like: https://gw.dragonpay.ph/Pay.aspx?merchantid=ABC&txnid=1234&…&mode=2  
+
+For the list of payment channels, see https://www.dragonpay.ph/wp-content/uploads/2014/05/Dragonpay-PS-API  
+
+***
+**Use Credit Card payment**  
