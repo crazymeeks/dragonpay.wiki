@@ -119,3 +119,41 @@ For the list of payment channels, see https://www.dragonpay.ph/wp-content/upload
 
 ***
 **Use Credit Card payment**  
+To enable/use credit card payment, please make sure you have **SoapClient** installed on your system and make call  
+sendBillingInfo($parameter_array) method. This method will return true if success, otherwise false.  
+**Example**  
+```
+$parameters = array(
+  'merchantid' => 'MERCHANTID',
+  'txnid' => rand(),
+  'amount' => 10,
+  'ccy' => 'PHP',
+  'description' => 'Test',
+  'email' => 'testemail@example.com',
+  'key' => 'YOURKEY',
+);
+
+$dragonpay = new Dragonpay($parameters);
+
+// Required send billing info parameter
+$sendbillinginfo_params = array(
+		 'merchantId' => 'MERCHANTID',
+		 'merchantTxnId' => 'Transaction_number',
+		 'firstName' => 'firstname',
+		 'lastName' => 'lastname',
+		 'address1' => 'address1',
+		 'address2' => 'address2'
+		 'city' => 'your_city',
+		 'state' => 'your_state',
+		 'country' => 'your_country',
+		 'zipCode' => 'your_zipcode',
+		 'telNo' => 'your_telno',
+		 'email' => 'your_valid_email',
+		);
+
+// check if validation pass with SendBillingInfo()
+if($dragonpay->sendBillingInfo($sendbillinginfo_params)){
+        // continue payment using credit.
+	$dragonpay->away();exit;
+}
+```
