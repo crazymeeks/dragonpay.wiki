@@ -119,8 +119,7 @@ For the list of payment channels, see https://www.dragonpay.ph/wp-content/upload
 
 ***
 **Use Credit Card payment**  
-To enable/use credit card payment, please make sure you have **SoapClient** installed on your system and make call  
-sendBillingInfo($parameter_array) method. This method will return true if success, otherwise false.  
+To enable/use credit card payment, please make sure you have **SoapClient** installed on your system and make call to **sendBillingInfo($parameter_array)** method. This method will return true if success, otherwise false.  
 **Example**  
 ```
 $parameters = array(
