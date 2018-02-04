@@ -173,4 +173,13 @@ $parameters = [
    'ccy' => 'PHP',
    'description' => 'Testing using web service',
 ];
+
+$dragonpay = new Dragonpay;
+
+$token = $dragonpay->requestToken($parameters);
+
+// redirect to dragonpay using the return token
+if ($token instanceof Token) {
+   $dragonpay->useToken($token)->away();exit;
+}
 ```
