@@ -3,8 +3,10 @@
   
 This library will help you integrate your application with Dragonpay payment gateway.  
 
+***
+
 # What's New?  
-* You can use web service to communicate directly to PS server instead of passing request parameters through url. I recommend you to use this for greater security.  
+* You can use web service to communicate directly to PS server instead of passing request parameters through url. I recommend you to use this for greater security. Navigate to **SOAP/XML Web Service Model**
 
 ***
 
