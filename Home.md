@@ -1,7 +1,10 @@
 ![Dragonpay](https://www.dragonpay.ph/wp-content/themes/wp365_theme/img/logo_dragonpay.png)  
 ## Welcome to the dragonpay wiki!  
   
-This library will help you integrate your application with Dragonpay payment gateway.
+This library will help you integrate your application with Dragonpay payment gateway.  
+
+# What's New?  
+* You can use web service to communicate directly to PS server instead of passing request parameters through url. I recommend you to use this for greater security.  
 
 **Requirements:**
 * PHP 5.6 and above
@@ -84,7 +87,7 @@ you can add the 3rd parameter and set it to **false** when you initialize the **
 calling the **setRequestParameters().**   
   
 **Example:**
-```
+```php
 $dragonpay = (new Dragonpay($parameters, null, false))->away();
 OR  
 $dragonpay = new Dragonpay;  
@@ -94,7 +97,7 @@ $dragonpay->setRequestParameters($parameters, null, false)->away();
 ***
 **Specifying Dragonpay payment gateway url**  
 * If you wish to specify or change the dragonpay url, you can pass the actual url in the second parameter of Dragonpay class's __constructor or setRequestParameters(). **But this is not necessary as this library automatically set the production and sandbox url by default**.
-```
+```php
 $dragonpay = (new Dragonpay($parameters, 'http://test.dragonpay.com/Pay.aspx', false))->away();
 OR  
 $dragonpay = new Dragonpay;  
@@ -107,7 +110,7 @@ Payment Channels are grouped together by type. E.g Online Banking, Over-the-Coun
 You can set payment channel by calling `filterPaymentChannel()` method.
 
 **Example**  
-```  
+```php
 $dragonpay = new Dragonpay;  
 // Over-the-Counter Banking and ATM
 $dragonpay->filterPaymentChannel(2);  
@@ -121,7 +124,7 @@ For the list of payment channels, see https://www.dragonpay.ph/wp-content/upload
 **Use Credit Card payment**  
 To enable/use credit card payment, please make sure you have **SoapClient** installed on your system and make call to **sendBillingInfo($parameter_array)** method. This method will return true if success, otherwise false.  
 **Example**  
-```
+```php
 $parameters = array(
   'merchantid' => 'MERCHANTID',
   'txnid' => rand(),
