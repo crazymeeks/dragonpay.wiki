@@ -19,7 +19,7 @@ This library will help you integrate your application with Dragonpay payment gat
 ***
 
 **Example**
-``` <?php  
+```php
 use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Dragonpay;
 class TestController
 {  
@@ -44,7 +44,7 @@ class TestController
 
 **Or if you are using Laravel, you can inject the Dragonpay class directly anywhere in class constructor like in Controller.**
 
-``` 
+```php
 use App\Http\Controllers\Controller;
 use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Dragonpay;
 
