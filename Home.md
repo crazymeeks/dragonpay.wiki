@@ -189,4 +189,5 @@ $token = $dragonpay->requestToken($parameters);
 if ($token instanceof Token) {
    $dragonpay->useToken($token)->away();exit;
 }
-```
+```  
+Install v1.1.0.x-dev to use this functionality via composer: composer require crazymeeks/dragonpay v1.1.0.x-dev
