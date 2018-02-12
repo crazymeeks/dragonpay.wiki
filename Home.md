@@ -191,4 +191,4 @@ if ($token instanceof Token) {
 }
 ```  
 ### Install v1.1.0.x-dev to use this functionality via composer:  
-`composer require crazymeeks/dragonpay v1.1.0.x-dev`
+`composer require crazymeeks/dragonpay v1.1.2`
