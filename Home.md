@@ -167,7 +167,7 @@ if($dragonpay->sendBillingInfo($sendbillinginfo_params)){
 ***
 
 # SOAP/XML Web Service Model
-For greater security, you can the API using XML Web Service Model. Under this model, the parameters are not passed through browser redirect which are visible to end-users. Instead parameters are exchanged directly between the Merchant site and Payment Switch servers through SOAP calls. The PS will return a token which you will be used to redirect to PS. You can do it by:
+For greater security, you can use the API using XML Web Service Model. Under this model, the parameters are not passed through browser redirect which are visible to end-users. Instead parameters are exchanged directly between the Merchant site and Payment Switch servers through SOAP calls. The PS will return a token which you will be used to redirect to PS. You can do it by:
 ```php
 use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Token;
 use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Dragonpay;
