@@ -190,5 +190,5 @@ if ($token instanceof Token) {
    $dragonpay->useToken($token)->away();exit;
 }
 ```  
-### Install v1.1.2 to use this functionality via composer:  
-`composer require crazymeeks/dragonpay v1.1.2`
+### Install dev-master to use this functionality via composer:  
+`composer require crazymeeks/dragonpay dev-master`
