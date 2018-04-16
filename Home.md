@@ -14,6 +14,7 @@ This library will help you integrate your application with Dragonpay payment gat
 * PHP 5.6 and above
 * Dragonpay merchant account.
 * PSR-4
+* SoapClient Library
 
 ***
 
