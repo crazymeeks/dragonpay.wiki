@@ -184,6 +184,9 @@ $parameters = [
 
 $dragonpay = new Dragonpay;
 
+// Uncomment this if you are implementing this in production
+// $dragonpay->setPaymentMode('production');
+
 $token = $dragonpay->requestToken($parameters);
 
 // redirect to dragonpay using the return token
