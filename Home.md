@@ -144,18 +144,18 @@ $dragonpay = new Dragonpay($parameters);
 
 // Required send billing info parameter
 $sendbillinginfo_params = array(
-		 'merchantId' => 'MERCHANTID',
-		 'merchantTxnId' => 'Transaction_number',
-		 'firstName' => 'firstname',
-		 'lastName' => 'lastname',
-		 'address1' => 'address1',
-		 'address2' => 'address2'
-		 'city' => 'your_city',
-		 'state' => 'your_state',
+		 'merchantId' => 'MERCHANTID', // A unique code assigned to Merchant
+		 'merchantTxnId' => 'Transaction_number', // Merchant's unique transaction id
+		 'firstName' => 'firstname', // Firstname of the customer
+		 'lastName' => 'lastname', // Lastname of the customer
+		 'address1' => 'address1', // Street address
+		 'address2' => 'address2' // Village, subdivision, etc.
+		 'city' => 'your_city', // City or Municipality
+		 'state' => 'your_state', //State of province
 		 'country' => 'your_country', // 2-char ISO country code(ex. PH, US, CA)
-		 'zipCode' => 'your_zipcode', // [Optional]
-		 'telNo' => 'your_telno',
-		 'email' => 'your_valid_email',
+		 'zipCode' => 'your_zipcode', // [Optional] zip code
+		 'telNo' => 'your_telno', // Telephone number
+		 'email' => 'your_valid_email', // Email address of customer
 		);
 
 // check if validation pass with SendBillingInfo()
