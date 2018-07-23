@@ -152,8 +152,8 @@ $sendbillinginfo_params = array(
 		 'address2' => 'address2'
 		 'city' => 'your_city',
 		 'state' => 'your_state',
-		 'country' => 'your_country',
-		 'zipCode' => 'your_zipcode',
+		 'country' => 'your_country', // 2-char ISO country code(ex. PH, US, CA)
+		 'zipCode' => 'your_zipcode', // [Optional]
 		 'telNo' => 'your_telno',
 		 'email' => 'your_valid_email',
 		);
