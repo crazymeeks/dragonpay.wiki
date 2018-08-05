@@ -195,4 +195,7 @@ if ($token instanceof Token) {
 }
 ```  
 ### Install dev-master to use this functionality via composer:  
-`composer require crazymeeks/dragonpay dev-master`
+`composer require crazymeeks/dragonpay dev-master`  
+
+### Security
+We take the security seriously. If you found any security issues, please create an issue or email me directly at: jeffclaud17@gmail.com
