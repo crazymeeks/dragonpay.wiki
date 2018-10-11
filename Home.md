@@ -4,6 +4,12 @@
 This library will help you integrate your application with Dragonpay payment gateway.  
 
 ***
+# Coming soon
+* Will be releasing version 3.0 this October.
+* Version 3.0 will provide the following:
+`Debugging`
+`Parameters consistency`
+`Developer friendly options will be included`
 
 # What's New?  
 * You can use web service to communicate directly to PS server instead of passing request parameters through url. I recommend you to use this for greater security. Please see **SOAP/XML Web Service Model**
