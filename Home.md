@@ -4,7 +4,7 @@
 This library will help you integrate your application with Dragonpay payment gateway.  
 
 ***
-# Coming soon
+# Coming soon!!!
 * Will be releasing version 3.0 this October.
 * Version 3.0 will provide the following:
 `Debugging`
