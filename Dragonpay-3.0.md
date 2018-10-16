@@ -23,6 +23,8 @@ This library will help you integrate your application with Dragonpay payment gat
 
 namespace YourNameSpace;
 
+use Crazymeeks\Foundation\PaymentGateway\Dragonpay;
+
 class ExampleClass
 {
 
@@ -59,7 +61,7 @@ For **greater security**, you can use the API using XML Web Service Model. Under
 
 namespace YourNameSpace;
 
-
+use Crazymeeks\Foundation\PaymentGateway\Dragonpay;
 use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Token;
 
 class ExampleClass
@@ -108,7 +110,7 @@ To use credit card payment, please make sure you SoapClient is installed/enabled
 
 namespace YourNameSpace;
 
-
+use Crazymeeks\Foundation\PaymentGateway\Dragonpay;
 use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Token;
 
 class ExampleClass
@@ -170,6 +172,8 @@ You can set payment channel by calling `filterPaymentChannel()` method and pass 
 
 namespace YourNameSpace;
 
+use Crazymeeks\Foundation\PaymentGateway\Dragonpay;
+
 class ExampleClass
 {
 
@@ -209,6 +213,7 @@ You can wrap your code in a `try{}catch(){}` and use `Crazymeeks\Foundation\Exce
 
 namespace YourNameSpace;
 
+use Crazymeeks\Foundation\PaymentGateway\Dragonpay;
 use Crazymeeks\Foundation\Exceptions\PaymentException;
 
 class ExampleClass
