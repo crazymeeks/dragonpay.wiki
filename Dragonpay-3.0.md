@@ -201,7 +201,7 @@ class ExampleClass
 ```  
 
 ***
-#### Exceptions
+### Exceptions
   
 You can wrap your code in a `try{}catch(){}` and use `Crazymeeks\Foundation\Exceptions\PaymentException` so you can catch error and see error message safely when something went wrong.  
 ```php
