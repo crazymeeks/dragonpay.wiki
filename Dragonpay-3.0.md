@@ -141,7 +141,10 @@ class ExampleClass
         $testing = false; # Set Payment mode to production
         $dragonpay = new Dragonpay( $testing );
         $dragonpay->useCreditCard($parameters)->away();
-
+        
+        # If you intended to use SOAP, just chain call
+        # getToken($parameters) method like below
+        # $dragonpay->useCreditCard($parameters)->getToken($parameters)->away();
 
      }
 }
