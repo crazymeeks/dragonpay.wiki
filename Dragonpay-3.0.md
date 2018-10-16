@@ -5,4 +5,8 @@ This library will help you integrate your application with Dragonpay payment gat
 
 ### Supported PHP versions:  
 * 5.6
-* 7.*
+* 7.*  
+
+### Getting Started  
+Download library using composer:  
+* composer require crazymeeks/dragonpay v3.0  
