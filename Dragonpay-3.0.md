@@ -53,4 +53,45 @@ class ExampleClass
 
 ***
 ### SOAP/XML Web Service Model  
-For greater security, you can use the API using XML Web Service Model. Under this model, the parameters are not passed through browser redirect which are visible to end-users. Instead parameters are exchanged directly between the Merchant site and Payment Switch servers through SOAP calls. The PS will return a token which you will be used to redirect to PS. You can do it by:
+For **greater security**, you can use the API using XML Web Service Model. Under this model, the parameters are not passed through browser redirect which are visible to end-users. Instead parameters are exchanged directly between the Merchant site and Payment Switch servers through SOAP calls. The PS will return a token which you will be used to redirect to PS. You can do it by:  
+```php
+<?php
+
+namespace YourNameSpace;
+
+
+use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Token;
+
+class ExampleClass
+{
+
+     public function postCheckout()
+     {
+          $parameters = [
+
+            'merchantid' => 'MERCHANTID', # Varchar(20) A unique code assigned to Merchant
+            'txnid' => 'TXNID', # Varchar(40) A unique id identifying this specific transaction from the merchant site
+            'amount' => 1, # Numeric(12,2) The amount to get from the end-user (XXXX.XX)
+            'ccy' => 'PHP', # Char(3) The currency of the amount
+            'description' => 'Test', # Varchar(128) A brief description of what the payment is for
+            'email' => 'test@example.com', # Varchar(40) email address of customer
+            'password' => 'MERCHANTKEY', # This will be use to generate a digest key
+            'param1' => 'param1', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
+            'param2' => 'param2', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
+
+        ];
+
+        // Initialize Dragonpay
+        $dragonpay = new Dragonpay();
+        // Get token from Dragonpay
+        $token = $dragonpay->getToken($parameters);
+        // If $token instance of Crazymeeks\Foundation\PaymentGateway\Dragonpay\Token, then proceed
+        if ( $token instanceof Token ) {
+             $dragonpay->away();
+        }
+
+
+     }
+}
+
+```  
