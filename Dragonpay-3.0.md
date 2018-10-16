@@ -3,4 +3,6 @@
   
 This library will help you integrate your application with Dragonpay payment gateway.  
 
-# What's new?  
+### Supported PHP versions:  
+* 5.6
+* 7.*
