@@ -211,6 +211,17 @@ class ExampleClass
 }
 ```  
 
+
+***
+### Payment Mode
+  
+By default, the payment mode of this library is sandbox. To change this to production, just pass boolean `false` to constructor of `Crazymeeks\Foundation\PaymentGateway\Dragonpay`.  
+```php
+<?php
+
+$testing = false;
+$dragonpay = new Dragonpay($testing);
+```
 ***
 ### Exceptions
   
