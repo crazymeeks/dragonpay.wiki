@@ -36,11 +36,16 @@ class ExampleClass
             'ccy' => 'PHP', # Char(3) The currency of the amount
             'description' => 'Test', # Varchar(128) A brief description of what the payment is for
             'email' => 'test@example.com', # Varchar(40) email address of customer
-            'password' => 'PASSWORD', # This will be use to generate a digest key
+            'password' => 'MERCHANTKEY', # This will be use to generate a digest key
             'param1' => 'param1', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
             'param2' => 'param2', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
 
         ];
+
+        // Initialize Dragonpay
+        $dragonpay = new Dragonpay();
+        $dragonpay->setParameters($parameters)->away();
+
      }
 }
 ```
