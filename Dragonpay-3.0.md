@@ -13,7 +13,8 @@ This library will help you integrate your application with Dragonpay payment gat
 ***
 ### What's new?  
 * Parameters are now consistent in both SOAP/XML Web Service Model and a normal request.
-* Added Exceptions for easy debugging
+* Added Exceptions for easy debugging.
+* Since Credit Card is not supported in sandbox, you can mock `Crazymeeks\Foundation\PaymentGateway\Dragonpay` and stub `useCreditCard()` method during your testing.
 
 ### Getting Started  
 1. Download library using composer:  
