@@ -95,3 +95,7 @@ class ExampleClass
 }
 
 ```  
+
+***
+### Using Credit Card  
+To use credit card payment, please make sure you SoapClient is installed/enabled on your system and make call to `useCreditCard($parameters)` method. This method will throw `Crazymeeks\Foundation\Exceptions\SendBillingInfoException` when error occurred.
