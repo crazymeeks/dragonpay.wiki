@@ -11,6 +11,9 @@ This library will help you integrate your application with Dragonpay payment gat
 * 7.*  
 
 ***
+### What's new?  
+* Parameters are now consistent in both SOAP/XML Web Service Model and a normal request.
+* Added Exceptions for easy debugging
 
 ### Getting Started  
 1. Download library using composer:  
