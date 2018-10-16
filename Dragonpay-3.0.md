@@ -99,6 +99,7 @@ class ExampleClass
 ***
 ### Using Credit Card  
 To use credit card payment, please make sure you SoapClient is installed/enabled on your system and make call to `useCreditCard($parameters)` method. This method will throw `Crazymeeks\Foundation\Exceptions\SendBillingInfoException` when error occurred.  
+**Note: ** credit card is only available in production.  
 ```php
 <?php
 
@@ -145,4 +146,44 @@ class ExampleClass
      }
 }
 
-```
+```  
+
+***
+### Filtering Payment Channels  
+Payment Channels are grouped together by type. E.g `Online Banking`, `Over-the-Counter/ATM`, etc.
+You can set payment channel by calling `filterPaymentChannel()` method.  
+```php
+
+<?php
+
+namespace YourNameSpace;
+
+class ExampleClass
+{
+
+     public function postCheckout()
+     {
+          $parameters = [
+
+            'merchantid' => 'MERCHANTID', # Varchar(20) A unique code assigned to Merchant
+            'txnid' => 'TXNID', # Varchar(40) A unique id identifying this specific transaction from the merchant site
+            'amount' => 1, # Numeric(12,2) The amount to get from the end-user (XXXX.XX)
+            'ccy' => 'PHP', # Char(3) The currency of the amount
+            'description' => 'Test', # Varchar(128) A brief description of what the payment is for
+            'email' => 'test@example.com', # Varchar(40) email address of customer
+            'password' => 'MERCHANTKEY', # This will be use to generate a digest key
+            'param1' => 'param1', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
+            'param2' => 'param2', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
+
+        ];
+
+        // Initialize Dragonpay
+        $dragonpay = new Dragonpay();
+        // Filter payment channel
+        $dragonpay->filterPaymentChannel( Dragonpay::ONLINE_BANK );
+        // Set parameters, then redirect to dragonpay
+        $dragonpay->setParameters($parameters)->away();
+
+     }
+}
+```  
