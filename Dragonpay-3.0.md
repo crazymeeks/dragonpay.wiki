@@ -151,14 +151,14 @@ class ExampleClass
 ***
 ### Filtering Payment Channels  
 ##### Available payment channels:  
-* Dragonpay::ONLINE_BANK
-* Dragonpay::OTC_BANK
-* Dragonpay::OTC_NON_BANK
-* Dragonpay::PAYPAL
-* Dragonpay::GCASH
-* Dragonpay::INTL_OTC
+* `Dragonpay::ONLINE_BANK`
+* `Dragonpay::OTC_BANK`
+* `Dragonpay::OTC_NON_BANK`
+* `Dragonpay::PAYPAL`
+* `Dragonpay::GCASH`
+* `Dragonpay::INTL_OTC`  
 Payment Channels are grouped together by type. E.g `Online Banking`, `Over-the-Counter/ATM`, etc.
-You can set payment channel by calling `filterPaymentChannel()` method.  
+You can set payment channel by calling `filterPaymentChannel()` method and pass one of the available payment channels above.  
 ```php
 
 <?php
