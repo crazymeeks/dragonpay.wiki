@@ -19,7 +19,7 @@ This library will help you integrate your application with Dragonpay payment gat
 
 **How to use?**
 1. Download library using composer:  
-`composer require crazymeeks/dragonpay dev-master`
+`composer require crazymeeks/dragonpay v1.1.4`
 2. After downloading, use the Dragonpay class anywhere in your code:  
 `use Crazymeeks\Foundation\PaymentGateway\Dragonpay\Dragonpay;`
 
