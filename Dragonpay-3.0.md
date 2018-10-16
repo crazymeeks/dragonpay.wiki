@@ -3,7 +3,7 @@
   
 This library will help you integrate your application with Dragonpay payment gateway.  
 
-### Changed log  
+# Changed log  
 `Crazymeeks\Foundation\PaymentGateway\Dragonpay\Dragonpay` is now `Crazymeeks\Foundation\PaymentGateway\Dragonpay`
 
 ### Supported PHP versions:  
