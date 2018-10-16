@@ -26,6 +26,9 @@ namespace YourNameSpace;
 class ExampleClass
 {
 
-       
+     public function postCheckout()
+     {
+
+     }
 }
 ```
