@@ -271,3 +271,8 @@ class ExampleClass
      }
 }
 ```
+
+***
+### Postback & Return URL
+Postback is not handled by this package. It should be implemented separately by the developers. Please read Dragonpay's official documentation regarding on how to implement `postback` and `return url`.  
+Read it <a href="https://www.dragonpay.ph/wp-content/uploads/2014/05/Dragonpay-PS-API" target="_blank">here</a>
