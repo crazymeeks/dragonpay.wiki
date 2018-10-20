@@ -46,7 +46,7 @@ class ExampleClass
             'amount' => 1, # Numeric(12,2) The amount to get from the end-user (XXXX.XX)
             'ccy' => 'PHP', # Char(3) The currency of the amount
             'description' => 'Test', # Varchar(128) A brief description of what the payment is for
-            'email' => 'test@example.com', # Varchar(40) email address of customer
+            'email' => 'some@merchant.ph', # Varchar(40) email address of customer
             'password' => 'MERCHANTKEY', # This will be use to generate a digest key
             'param1' => 'param1', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
             'param2' => 'param2', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
@@ -87,7 +87,7 @@ class ExampleClass
             'amount' => 1, # Numeric(12,2) The amount to get from the end-user (XXXX.XX)
             'ccy' => 'PHP', # Char(3) The currency of the amount
             'description' => 'Test', # Varchar(128) A brief description of what the payment is for
-            'email' => 'test@example.com', # Varchar(40) email address of customer
+            'email' => 'some@merchant.ph', # Varchar(40) email address of customer
             'password' => 'MERCHANTKEY', # This will be use to generate a digest key
             'param1' => 'param1', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
             'param2' => 'param2', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
@@ -197,7 +197,7 @@ class ExampleClass
             'amount' => 1, # Numeric(12,2) The amount to get from the end-user (XXXX.XX)
             'ccy' => 'PHP', # Char(3) The currency of the amount
             'description' => 'Test', # Varchar(128) A brief description of what the payment is for
-            'email' => 'test@example.com', # Varchar(40) email address of customer
+            'email' => 'some@merchant.ph', # Varchar(40) email address of customer
             'password' => 'MERCHANTKEY', # This will be use to generate a digest key
             'param1' => 'param1', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
             'param2' => 'param2', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
@@ -250,7 +250,7 @@ class ExampleClass
             'amount' => 1, # Numeric(12,2) The amount to get from the end-user (XXXX.XX)
             'ccy' => 'PHP', # Char(3) The currency of the amount
             'description' => 'Test', # Varchar(128) A brief description of what the payment is for
-            'email' => 'test@example.com', # Varchar(40) email address of customer
+            'email' => 'some@merchant.ph', # Varchar(40) email address of customer
             'password' => 'MERCHANTKEY', # This will be use to generate a digest key
             'param1' => 'param1', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
             'param2' => 'param2', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
@@ -275,4 +275,9 @@ class ExampleClass
 ***
 ### Postback & Return URL
 Postback is not handled by this package. It should be implemented separately by the developers. Please read Dragonpay's official documentation regarding on how to implement `postback` and `return url`.  
-Read it <a href="https://www.dragonpay.ph/wp-content/uploads/2014/05/Dragonpay-PS-API" target="_blank">here</a>
+Read it <a href="https://www.dragonpay.ph/wp-content/uploads/2014/05/Dragonpay-PS-API" target="_blank">here</a>  
+
+***
+
+### Tips
+Do not use email domain `@example.com`. It seems the Payment switch does not accept it.
