@@ -238,9 +238,9 @@ If you want to go directly to a payment channel without having to select from th
 * PayPal  
   
 **Available Processors:**  
-* Processor::CREDIT_CARD
-* Processor::GCASH
-* Processor::PAYPAL  
+* `Processor::CREDIT_CARD`
+* `Processor::GCASH`
+* `Processor::PAYPAL`  
 Usage: Import `Crazymeeks\Foundation\PaymentGateway\Options\Processor` class
 ```php
 <?php
@@ -276,16 +276,13 @@ class ExampleClass
                   ->withProcid(Processor::CREDIT_CARD)
                   ->away();
 
-        # Or if you prefer using SOAP/XML web service
-        /**
-        $token = $dragonpay->getToken(
-            $parameters
-        );
-        if ( $token instanceof Crazymeeks\Foundation\PaymentGateway\Dragonpay\Token ) {
+        ## Or if you prefer using SOAP/XML web service
+        #$token = $dragonpay->getToken($parameters);
+        #if ( $token instanceof Crazymeeks\Foundation\PaymentGateway\Dragonpay\Token ) {
               // use procid
-              $dragonpay->withProcid(Processor::CREDIT_CARD)->away();
-        }
-        */
+        #      $dragonpay->withProcid(Processor::CREDIT_CARD)->away();
+        #}
+        
 
      }
 }
