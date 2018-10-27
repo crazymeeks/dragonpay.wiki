@@ -20,15 +20,15 @@ This library will help you integrate your application with Dragonpay payment gat
 * Pre-selecting Payment Channel
 
 ### In this page
-* Getting Started
-* SOAP/XML Web Service Model
-* Using Credit Card
-* Filtering Payment Channels
-* Pre-selecting Payment Channel
-* Payment Mode
-* Exceptions
-* Postback & Return URL
-* Tips
+* `Getting Started`
+* `SOAP/XML Web Service Model`
+* `Using Credit Card`
+* `Filtering Payment Channels`
+* `Pre-selecting Payment Channel`
+* `Payment Mode`
+* `Exceptions`
+* `Postback & Return URL`
+* `Tips`
 
 ***
 
@@ -353,4 +353,6 @@ Read it <a href="https://www.dragonpay.ph/wp-content/uploads/2014/05/Dragonpay-P
 ***
 
 ### Tips
-Do not use email domain `@example.com`. It seems the Payment switch does not accept it.
+Do not use email domain `@example.com`. It seems the Payment switch does not accept it.  
+  
+I encourage you to contribute in this package. Just create pull request. `#sharingiscaring`
