@@ -17,12 +17,14 @@ This library will help you integrate your application with Dragonpay payment gat
 * Since Credit Card is not supported in sandbox, you can mock `Crazymeeks\Foundation\PaymentGateway\Dragonpay` and stub `useCreditCard()` method during your testing.
 * Throws Exceptions whenever error occured during PS communication for easy debugging.
 * Payment channel settings
+* Pre-selecting Payment Channel
 
 ### In this page
 * Getting Started
 * SOAP/XML Web Service Model
 * Using Credit Card
 * Filtering Payment Channels
+* Pre-selecting Payment Channel
 * Payment Mode
 * Exceptions
 * Postback & Return URL
@@ -227,6 +229,68 @@ class ExampleClass
 }
 ```  
 
+***
+### Pre-selecting Payment Channels
+If you want to go directly to a payment channel without having to select from the dropdown list and without stopping by the Dragonpay selection page, you can chain call the `withProcid($procid)` method. This method will throw `Crazymeeks\Foundation\Exceptions\InvalidProcessIdException` when processor id is not supported.  
+**Note:** This feature is currently supported only for the following processor id's:  
+* Globe Gcash
+* Credit Cards
+* PayPal  
+  
+**Available Processors:**  
+* Processor::CREDIT_CARD
+* Processor::GCASH
+* Processor::PAYPAL  
+Usage: Import `Crazymeeks\Foundation\PaymentGateway\Options\Processor` class
+```php
+<?php
+
+namespace YourNameSpace;
+
+use Crazymeeks\Foundation\PaymentGateway\Dragonpay;
+use Crazymeeks\Foundation\PaymentGateway\Options\Processor;
+
+class ExampleClass
+{
+
+     public function postCheckout()
+     {
+          $parameters = [
+
+            'merchantid' => 'MERCHANTID', # Varchar(20) A unique code assigned to Merchant
+            'txnid' => 'TXNID', # Varchar(40) A unique id identifying this specific transaction from the merchant site
+            'amount' => 1, # Numeric(12,2) The amount to get from the end-user (XXXX.XX)
+            'ccy' => 'PHP', # Char(3) The currency of the amount
+            'description' => 'Test', # Varchar(128) A brief description of what the payment is for
+            'email' => 'some@merchant.ph', # Varchar(40) email address of customer
+            'password' => 'MERCHANTKEY', # This will be use to generate a digest key
+            'param1' => 'param1', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
+            'param2' => 'param2', # Varchar(80) [OPTIONAL] value that will be posted back to the merchant url when completed
+
+        ];
+
+        // Initialize Dragonpay
+        $dragonpay = new Dragonpay();
+        // Set parameters, then redirect to dragonpay
+        $dragonpay->setParameters($parameters)
+                  ->withProcid(Processor::CREDIT_CARD)
+                  ->away();
+
+        # Or if you prefer using SOAP/XML web service
+        /**
+        $token = $dragonpay->getToken(
+            $parameters
+        );
+        if ( $token instanceof Crazymeeks\Foundation\PaymentGateway\Dragonpay\Token ) {
+              // use procid
+              $dragonpay->withProcid(Processor::CREDIT_CARD)->away();
+        }
+        */
+
+     }
+}
+
+```
 
 ***
 ### Payment Mode
