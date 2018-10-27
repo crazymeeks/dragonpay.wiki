@@ -355,4 +355,6 @@ Read it <a href="https://www.dragonpay.ph/wp-content/uploads/2014/05/Dragonpay-P
 ### Tips
 Do not use email domain `@example.com`. It seems the Payment switch does not accept it.  
   
+### Miscellaneous
+If you found any security issues or bugs, it will be a big help if you raise an issue or email the author directly and will address it right away.  
 I encourage you to contribute in this package. Just create pull request. `#sharingiscaring`
