@@ -8,7 +8,7 @@ This library will help you integrate your application with Dragonpay payment gat
 
 ### Supported PHP versions:  
 * 5.6
-* 7.*  
+* 7.x  
 
 ***
 ### What's new?  
