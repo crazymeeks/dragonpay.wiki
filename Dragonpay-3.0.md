@@ -77,8 +77,8 @@ class ExampleClass
 ```  
 
 ***
-### SOAP/XML Web Service Model  
-For **greater security**, you can use the API using XML Web Service Model. Under this model, the parameters are not passed through browser redirect which are visible to end-users. Instead parameters are exchanged directly between the Merchant site and Payment Switch servers through SOAP calls. The PS will return a token which you will be used to redirect to PS.  
+### SOAP/XML Web Service Model(Recommended)   
+For **GREATER SECURITY**, you can use the API using XML Web Service Model. Under this model, the parameters are not passed through browser redirect which are visible to end-users. Instead parameters are exchanged directly between the Merchant site and Payment Switch servers through SOAP calls. The PS will return a token which you will be used to redirect to PS.  
 Just make sure you have `SoapClient` enabled/installed on your system and call `getToken()` method.  
  You can do it by:  
 ```php
