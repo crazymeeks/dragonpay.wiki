@@ -33,10 +33,10 @@ This library will help you integrate your application with Dragonpay payment gat
 ***
 
 ### Getting Started  
-1. Download library using composer:  
-* `composer require crazymeeks/dragonpay v3.0.0`  
+1. Download library version **v3.0.0** or **v3.1.0** using composer:  
+ `composer require crazymeeks/dragonpay v3.0.0`  
 2. After downloading, use the` Dragonpay` class anywhere in your code:  
-* `use Crazymeeks\Foundation\PaymentGateway\Dragonpay;`  
+ `use Crazymeeks\Foundation\PaymentGateway\Dragonpay;`  
 
 ***
 
