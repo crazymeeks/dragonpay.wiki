@@ -170,7 +170,7 @@ class ExampleClass
         $dragonpay = new Dragonpay( $testing );
         $dragonpay->useCreditCard($parameters)->away();
         
-        # If you intended to use SOAP, just chain call
+        # If you wantto use SOAP, just chain call
         # getToken($parameters) method like below
         # $dragonpay->useCreditCard($parameters)->getToken($parameters)->away();
 
