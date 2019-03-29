@@ -347,7 +347,7 @@ class ExampleClass
 
 ***
 ### Postback & Return URL
-Coming soon...
+This feature will be included in the next release.
 
 ***
 
