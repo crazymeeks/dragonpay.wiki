@@ -288,7 +288,18 @@ class ExampleClass
 }
 
 ```
-
+#### Note: Additional Processors has been integrated and will be available in the next release. But if need it, just install `dev-master` version.
+**New Processors are:**  
+* `Processor::BAYADCENTER`
+* `Processor::BITCOIN`
+* `Processor::CEBUANA_LHUILLIER`
+* `Processor::CHINA_UNIONPAY`
+* `Processor::DRAGONPAY_PREPARED_CREDITS`
+* `Processor::ECPAY`
+* `Processor::LBC`
+* `Processor::MLHUILLIER`
+* `Processor::ROBINSONS_DEPT_STORE`
+* `Processor::SM_PAYMENT_COUNTERS`
 ***
 ### Payment Mode
   
