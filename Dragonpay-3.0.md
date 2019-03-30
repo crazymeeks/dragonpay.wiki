@@ -347,7 +347,56 @@ class ExampleClass
 
 ***
 ### Postback & Return URL
-This feature will be included in the next release.
+Handling Postback will be included in the next official release. But you need it, install `dev-master`.  
+Then you can call the `handlePostback()` method. This accepts Closure or Object that implements `Crazymeeks\Foundation\PaymentGateway\Handler\PostbackHandlerInterface`. `handlePostback()` method will pass an array like this:  
+```php
+
+array(
+   'txnid' => '109019',
+   'refno' => '0398739',
+   'status' => 'S',
+   'message' => 'loioeiu8398!)()39483',
+   'digest'  => '0oi30430aoi!)04490',
+   'description' => 'Success'
+)
+
+```
+  
+Using closure/anonymous function:    
+```php
+<?php
+$dragonpay = new Dragonpay();
+$dragonpay->handlePostback(function($data){
+     // do your stuff here like save data to your database.
+     $insert = "Insert INTO mytable(`txnid`, `refno`, `status`) VALUES ($data['txnid'], $data['refno'])";
+     mysql_query($insert);
+
+     # or if you are in Laravel, you can use Model of DB Facade...
+     // DB::table('mytable')->insert($data);
+     
+});
+```  
+  
+Or you can create your own class that implements `Crazymeeks\Foundation\PaymentGateway\Handler\PostbackHandlerInterface`:   
+```php
+<?php
+class MyPostBackHandler implements PostbackHandlerInterface
+{
+      public function handle(array $data)
+      {
+          // do your stuff here like save data to your database.
+           $insert = "Insert INTO mytable(`txnid`, `refno`, `status`) VALUES ($data['txnid'], $data['refno'])";
+           mysql_query($insert);
+
+           # or if you are in Laravel, you can use Model of DB Facade...
+           // DB::table('mytable')->insert($data);
+      }
+}
+$dragonpay = new Dragonpay();
+$dragonpay->handlePostback(new MyPostBackHandler());
+```  
+Returns:  
+   The return of the callback
 
 ***
 
