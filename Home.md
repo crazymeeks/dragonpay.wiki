@@ -4,8 +4,7 @@
 This library will help you integrate your application with Dragonpay payment gateway.  
 
 ***
-# Notice: This version will be deprecated soon! Please use [v3.0.0](https://github.com/crazymeeks/dragonpay/wiki/Dragonpay-3.0) instead.
-
+# Notice: This version has been deprecated!
 
 ***
 
