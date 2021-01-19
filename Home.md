@@ -5,7 +5,7 @@ This library will help you integrate your application with Dragonpay payment gat
 
 ***
 # Notice: This version has been deprecated!
-# Please use [v3.2.5](https://github.com/crazymeeks/dragonpay/wiki/v3.2.5)  
+# Please use [latest](https://github.com/crazymeeks/dragonpay/wiki/v3.2.8) version  
 ***
 
 **Requirements:**
